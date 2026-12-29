@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fast Downloader</title>
+<link rel="icon" href="icons/32.png">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px; box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, sans-serif; color: #e8fbff;
+    background: #08131f url(images/wallpaper.jpg) center / cover fixed; }
+  main { width: min(620px, 100%); box-sizing: border-box; padding: 8px 28px 20px; text-align: center;
+    background: rgba(9, 22, 35, .92); border: 1px solid #1f6f86; border-radius: 20px;
+    box-shadow: 0 0 45px rgba(34, 230, 214, .25); }
+  img { width: 210px; }
+  textarea { width: 100%; box-sizing: border-box; padding: 12px; resize: vertical; color: inherit;
+    background: #050d16; border: 1px solid #1f6f86; border-radius: 10px; font: 13px Consolas, monospace; }
+  :focus-visible { outline: 2px solid #2bff8a; outline-offset: 2px; }
+  button { margin-top: 14px; padding: 12px 48px; border: 0; border-radius: 10px; cursor: pointer;
+    font: 700 16px "Segoe UI", sans-serif; color: #04121a; background: linear-gradient(90deg, #22e6d6, #2bff8a); }
+  button:disabled { opacity: .5; cursor: default; }
+  footer { font-size: 12px; opacity: .6; }
+</style>
+<main>
+  <img src="images/logo.png" alt="Fast Downloader">
+  <textarea id="links" rows="8" aria-label="Links" placeholder="Paste your links here, one per line (up to 200)"></textarea>
+  <button id="go">Download all</button>
+  <p id="status" role="status"></p>
+  <footer>© ThesquadKLR</footer>
+</main>
+<script src="list.js"></script>
